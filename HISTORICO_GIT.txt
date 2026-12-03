@@ -1,3 +1,5 @@
-b5084c1 inicio: estrutura React Vite TypeScript
-8b5ac60 crud: banco IndexedDB e operacoes completas
-0b203b0 revisao final: interface responsiva e documentacao
+cdbfa09 docs: inclui documentacao e ajustes finais
+40908c7 entrega: adiciona evidencia do historico Git
+98ddb73 revisao final: interface responsiva e documentacao
+ab8e0b7 crud: banco IndexedDB e operacoes completas
+3462d1c inicio: estrutura React Vite TypeScript
