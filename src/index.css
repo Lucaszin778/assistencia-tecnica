@@ -1,0 +1,5 @@
+:root { font-family: Inter, system-ui, -apple-system, sans-serif; color: #15352b; background: #eef6f3; font-synthesis: none; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, input, select { font: inherit; }
+button { cursor: pointer; }
